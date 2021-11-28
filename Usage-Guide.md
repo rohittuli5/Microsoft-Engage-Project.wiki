@@ -1,5 +1,19 @@
 # How to Use?
 
+## Note
+**The website is hosted on [This Link](https://online-exam-proctoring.herokuapp.com/).**
+**I recommend running on this URL instead of running on your machine**
+
+If you wish to run it on your machine, 
+1. Clone the Repository
+2. Move to the Microsoft-Engage-Project folder
+`cd Microsoft-Engage-Project`
+3. Run `npm install`
+4. Move to client directory and run npm install again. `cd client` and `npm install`
+5. Move back to parent directory `cd ..`
+6. Run command npm run dev
+`npm run dev`
+This concurrently runs server and frontend. Give a few seconds for frontend to load on localhost:3000
 ## As a Professor:
 
 1. Open https://online-exam-proctoring.herokuapp.com/ It might take some time to load for the first time, will be faster from the next time.
